@@ -1,4 +1,4 @@
-# 🍓 BerryBot Wiki
+# 🍓 Masterlist
 
 **General**
 - [[Home]()](Home)
