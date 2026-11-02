@@ -37,7 +37,3 @@ BerryBot is a web-based dashboard built with Django and Python for managing and 
 - SQLite
 - HTML, CSS, JavaScript
 - Telegram Bot API
-
----
-
-*BerryBot Dashboard — A cozy little control center for your Telegram bots.*
