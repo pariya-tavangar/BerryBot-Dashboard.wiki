@@ -1,7 +1,7 @@
 # 🍓 Masterlist
 
 ### General
-- [Home] (https://github.com/pariya-tavangar/BerryBot-Dashboard/wiki)
+- [Home](https://github.com/pariya-tavangar/BerryBot-Dashboard/wiki)
 - [Project Structure](coming soon)
 
 ### Getting Started
